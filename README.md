@@ -28,5 +28,5 @@ I'm a BCA graduate interested in software development and building practical app
 
 ### 📫 Connect with Me
 
-- LinkedIn: [My LinkedIn](YOUR_LINKEDIN_URL)
-- Email: YOUR_EMAIL
+- LinkedIn: [My LinkedIn](https://bit.ly/3UFOsH5)
+
